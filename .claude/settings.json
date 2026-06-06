@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:Path = \"D:\\\\Setup\\\\flutter_windows_3.41.9-stable\\\\flutter\\\\bin;\" + $env:Path; flutter pub get)",
+      "PowerShell($env:Path = \"D:\\\\Setup\\\\flutter_windows_3.41.9-stable\\\\flutter\\\\bin;\" + $env:Path; flutter analyze 2>&1 | Out-String)",
+      "PowerShell($env:Path = \"D:\\\\Setup\\\\flutter_windows_3.41.9-stable\\\\flutter\\\\bin;\" + $env:Path; flutter analyze)",
+      "PowerShell($env:Path = \"D:\\\\Setup\\\\flutter_windows_3.41.9-stable\\\\flutter\\\\bin;\" + $env:Path; flutter test)",
+      "PowerShell($env:Path = \"D:\\\\Setup\\\\flutter_windows_3.41.9-stable\\\\flutter\\\\bin;\" + $env:Path; flutter devices)",
+      "PowerShell($env:Path = \"D:\\\\Setup\\\\flutter_windows_3.41.9-stable\\\\flutter\\\\bin;\" + $env:Path; flutter run -d chrome)",
+      "Bash(tail -f C:/Users/June/AppData/Local/Temp/claude/d--FPTseason-Ky8-PRM393-Hoc-lieu-lab8/47c2fa0d-a6e6-4b8f-b22c-71f7d5f584ee/tasks/bib033yog.output)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\June\\.claude\\projects\\d--FPTseason-Ky8-PRM393-Hoc-lieu-lab8"
+    ]
+  }
+}
